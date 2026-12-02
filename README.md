@@ -157,6 +157,7 @@ This repository contains free resources to learn System Design concepts and prep
 
 ## 📚 Books
 - [Designing Data-Intensive Applications](https://www.amazon.in/dp/9352135245)
+- [Folioroute](https://folioroute.com/best-system-design-books/) - A guide to choosing which system design books to read and in what order, comparing prerequisites and overlap between popular books.
 
 ## 📺 YouTube Channels
 - [Tech Dummies Narendra L](https://www.youtube.com/@TechDummiesNarendraL)
