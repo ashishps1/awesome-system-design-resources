@@ -3,6 +3,9 @@
 <p align="center">
   <img src="diagrams/system-design-github.png" width="400" height="250">
 </p>
+<p align="center">
+  <a href="https://algomaster.io/learn/system-design/">Master System Design</a>
+</p>
 
 This repository contains free resources to learn System Design concepts and prepare for interviews.
 
