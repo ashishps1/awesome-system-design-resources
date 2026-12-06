@@ -43,6 +43,7 @@ This repository contains free resources to learn System Design concepts and prep
 - [Idempotency](https://algomaster.io/learn/system-design/idempotency)
 - [Rate limiting](https://blog.algomaster.io/p/rate-limiting-algorithms-explained-with-code)
 - [API Design](https://abdulrwahab.medium.com/api-architecture-best-practices-for-designing-rest-apis-bf907025f5f)
+- [cloud-data-status-mcp](https://github.com/theluckystrike/cloud-data-status-mcp) - Zero-key MCP server for live cloud data and infrastructure status checks.
 
 ## 🗄️ Database Fundamentals
 - [Databases Types](https://algomaster.io/learn/system-design/database-types)
