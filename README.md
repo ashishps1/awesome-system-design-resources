@@ -153,7 +153,7 @@ This repository contains free resources to learn System Design concepts and prep
 
 ## 📇 Courses
 - [BuBird](https://www.bubird.com/courses/) - Free structured tech courses (System Design, Data Engineering, AI, ML, Python, SQL, Java, React and more) with code that runs in the browser, coding games, exams, interview questions and a free certificate on completion. System Design track: https://www.bubird.com/courses/system-design/
-- - [System Design Fundamentals](https://algomaster.io/learn/system-design/course-introduction)
+- [System Design Fundamentals](https://algomaster.io/learn/system-design/course-introduction)
 - [System Design Interviews](https://algomaster.io/learn/system-design-interviews/introduction)
 
 ## 📩 Newsletters
