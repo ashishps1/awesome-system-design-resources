@@ -41,6 +41,7 @@ This repository contains free resources to learn System Design concepts and prep
 - [WebSockets](https://blog.algomaster.io/p/websockets)
 - [Webhooks](https://algomaster.io/learn/system-design/webhooks)
 - [Idempotency](https://algomaster.io/learn/system-design/idempotency)
+- [Idempotency exercise: a lost acknowledgement after a write](https://github.com/UditSahu/webhook-delivery-lab)
 - [Rate limiting](https://blog.algomaster.io/p/rate-limiting-algorithms-explained-with-code)
 - [API Design](https://abdulrwahab.medium.com/api-architecture-best-practices-for-designing-rest-apis-bf907025f5f)
 
