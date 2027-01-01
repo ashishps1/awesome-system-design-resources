@@ -146,6 +146,7 @@ This repository contains free resources to learn System Design concepts and prep
 - [Design Zoom](https://www.youtube.com/watch?v=G32ThJakeHk)
 - [Design File Sharing System like Dropbox](https://www.youtube.com/watch?v=U0xTu6E2CT8)
 - [Design Ticket Booking System like BookMyShow](https://www.youtube.com/watch?v=lBAwJgoO3Ek)
+- [Design a Ticket Booking System: seat holds, payments, and double-booking prevention](https://www.faangplus.com/practice/hld/key-problems/commerce-and-payments/topic-pages/classic-problems-ticket-booking)
 - [Design Distributed Web Crawler](https://www.youtube.com/watch?v=BKZxZwUgL3Y)
 - [Design Code Deployment System](https://www.youtube.com/watch?v=q0KGYwNbf-0)
 - [Design Distributed Cloud Storage like S3](https://www.youtube.com/watch?v=UmWtcgC96X8)
