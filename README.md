@@ -151,6 +151,8 @@ This repository contains free resources to learn System Design concepts and prep
 - [Design Distributed Cloud Storage like S3](https://www.youtube.com/watch?v=UmWtcgC96X8)
 - [Design Distributed Locking Service](https://www.youtube.com/watch?v=v7x75aN9liM)
 
+More worked breakdowns: [Interview Prep Resources](https://github.com/clozo-ai/interview-prep-resources) - an open repository of 290+ system design guides written in the order an interviewer asks them, each with the follow-up that separates candidates and the trade-offs to name. Maintained by Interview Clozo (disclosed in its README).
+
 ## 📇 Courses
 - [System Design Fundamentals](https://algomaster.io/learn/system-design/course-introduction)
 - [System Design Interviews](https://algomaster.io/learn/system-design-interviews/introduction)
